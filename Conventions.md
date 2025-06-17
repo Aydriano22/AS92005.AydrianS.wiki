@@ -1,0 +1,1 @@
+Rules of designing a software

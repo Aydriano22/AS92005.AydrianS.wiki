@@ -1,7 +1,7 @@
 # Screenshots
 # Character and Set
 
-**prototype character** 22/07/25
+**Prototype character** 22/07/25
 <img width="250" height="400" alt="image" src="https://github.com/user-attachments/assets/efad89d2-b29d-4659-a64e-c23371267658" />
 
 

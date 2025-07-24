@@ -6,7 +6,7 @@
 
 
 **Creating a set** 24/07/25
-<img width="850" height="500" alt="image" src="https://github.com/user-attachments/assets/b7d47ffd-900e-4674-a087-444b743413fd" />
+<img width="500" height="450" alt="image" src="https://github.com/user-attachments/assets/b7d47ffd-900e-4674-a087-444b743413fd" />
 
 
 

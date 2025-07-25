@@ -10,6 +10,9 @@ Character creator website
 Apocalyptic city
 <img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/d539e409-efd1-4694-8d07-465e8e62fa70" />
 
+**Stage 2** 25/07/25 
+* I have added windows to the skyscrapers
+* I have created more buildings
 <img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/acb10dc5-26ea-44e6-9ee8-75ccb94fb10f" />
 
 

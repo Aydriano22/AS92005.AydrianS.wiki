@@ -14,6 +14,10 @@ Character creator website
 * I have created more buildings
 <img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/acb10dc5-26ea-44e6-9ee8-75ccb94fb10f" />
 
+**Stage 3** 29/07/25
+<img width="757" height="417" alt="image" src="https://github.com/user-attachments/assets/9508bd73-4902-4469-adb1-29a5f3f5d031" />
+
+
 
 
 

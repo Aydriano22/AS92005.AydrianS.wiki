@@ -17,6 +17,7 @@ Character creator website
 **Stage 3** 29/07/25
 * I have added more windows to finish off this lineup
 <img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/9508bd73-4902-4469-adb1-29a5f3f5d031" />
+
 **Stage 3** 29/07/25
 * Different view
 <img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/dcb091b0-9258-4fc6-bafe-3474cc06297f" />

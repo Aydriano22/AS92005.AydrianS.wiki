@@ -3,7 +3,7 @@
 
 **Prototype character** 22/07/25
 Character creator website
-<img width="250" height="400" alt="image" src="https://github.com/user-attachments/assets/efad89d2-b29d-4659-a64e-c23371267658" />
+<img width="100" height="300" alt="image" src="https://github.com/user-attachments/assets/efad89d2-b29d-4659-a64e-c23371267658" />
 
 # Creating a set 
 **Stage 1** 24/07/25 Apocalyptic city 

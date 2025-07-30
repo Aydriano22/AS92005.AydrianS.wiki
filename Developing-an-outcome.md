@@ -1,4 +1,3 @@
-# Screenshots
 # Old Character and Set
 
 **Old Prototype character** 22/07/25

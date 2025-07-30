@@ -22,6 +22,12 @@ Character creator website
 * Different view
 <img width="350" height="250" alt="image" src="https://github.com/user-attachments/assets/dcb091b0-9258-4fc6-bafe-3474cc06297f" />
 
+**Stage 4** 31/07/25
+* Discontinued
+* Final result
+<img width="350" height="250" alt="image" src="https://github.com/user-attachments/assets/030bfdea-879c-47fc-b14b-6e83bd3f8b99" />
+
+
 
 
 

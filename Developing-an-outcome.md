@@ -7,7 +7,7 @@ Character creator website
 
 # Creating a set 
 **Stage 1** 24/07/25 Apocalyptic city 
-<img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/d539e409-efd1-4694-8d07-465e8e62fa70" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/d539e409-efd1-4694-8d07-465e8e62fa70" />
 
 **Stage 2** 25/07/25 
 * I have added windows to the skyscrapers

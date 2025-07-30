@@ -12,15 +12,15 @@ Character creator website
 **Stage 2** 25/07/25 
 * I have added windows to the skyscrapers
 * I have created more buildings
-<img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/acb10dc5-26ea-44e6-9ee8-75ccb94fb10f" />
+<img width="350" height="250" alt="image" src="https://github.com/user-attachments/assets/acb10dc5-26ea-44e6-9ee8-75ccb94fb10f" />
 
 **Stage 3** 29/07/25
 * I have added more windows to finish off this lineup
-<img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/9508bd73-4902-4469-adb1-29a5f3f5d031" />
+<img width="350" height="250" alt="image" src="https://github.com/user-attachments/assets/9508bd73-4902-4469-adb1-29a5f3f5d031" />
 
 **Stage 3** 29/07/25
 * Different view
-<img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/dcb091b0-9258-4fc6-bafe-3474cc06297f" />
+<img width="350" height="250" alt="image" src="https://github.com/user-attachments/assets/dcb091b0-9258-4fc6-bafe-3474cc06297f" />
 
 
 

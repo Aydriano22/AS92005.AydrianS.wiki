@@ -33,7 +33,7 @@ Character creator website
 
 <img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/532e5fbc-149f-49e5-bd26-6abc50c0a941" />
 
-<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/b08eb6d4-dfad-4153-8c9e-9c76c966d66b" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/b08eb6d4-dfad-4153-8c9e-9c76c966d66b" />
 
 
 

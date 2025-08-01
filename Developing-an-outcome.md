@@ -28,7 +28,7 @@ Character creator website
 
 # New developing an outcome (New prototype)
 **Prototype character** 31/07/25
-<img width="752" height="482" alt="image" src="https://github.com/user-attachments/assets/a78ad460-bd4f-4ad9-b206-c85525f26fce" />
+<img width="650" height="500" alt="image" src="https://github.com/user-attachments/assets/a78ad460-bd4f-4ad9-b206-c85525f26fce" />
 
 <img width="613" height="518" alt="image" src="https://github.com/user-attachments/assets/532e5fbc-149f-49e5-bd26-6abc50c0a941" />
 

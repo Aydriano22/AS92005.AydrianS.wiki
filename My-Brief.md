@@ -8,4 +8,7 @@ I have kind of changed my initial brief, instead of working on making a city set
 
 **Story:** Friendly Friend is your interactive friend on Spline. You can make him bigger like a pufferfish.
 
+* Round body
+* Spikes
+
  

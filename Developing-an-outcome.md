@@ -37,7 +37,7 @@ Character creator website
 
 **Stage 2:** 1/08/25
 * Added some colour on the body and spikes
-<img width="450" height="500" alt="image" src="https://github.com/user-attachments/assets/06310e6e-e98e-48ab-bd5b-4a534db249fc" />
+<img width="450" height="450" alt="image" src="https://github.com/user-attachments/assets/06310e6e-e98e-48ab-bd5b-4a534db249fc" />
 
 
 

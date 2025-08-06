@@ -1,5 +1,4 @@
-# New developing an outcome (New prototype)
-# Prototype character 
+# Prototype Character
 **Stage 1:** 31/07/25
 <img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/a78ad460-bd4f-4ad9-b206-c85525f26fce" />
 

@@ -6,7 +6,7 @@ From into the future, the world is slowly breaking down into pieces. The world i
 **Animation/3d character:**
 I have kind of changed my initial brief, instead of working on making a city set and human figure, I'll be focusing on making a simple yet effective character and will learn how to animate it. Time is running out but I can make the most of it.
 
-**Story:** Friendly Friend is your interactive friend on Spline. You can make him bigger like a pufferfish.
+**Story:** Ball-loon is your interactive friend on Spline. You can make him bigger like a pufferfish.
 
 * Round body
 * Spikes

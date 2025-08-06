@@ -40,7 +40,7 @@ Character creator website
 <img width="450" height="400" alt="image" src="https://github.com/user-attachments/assets/06310e6e-e98e-48ab-bd5b-4a534db249fc" />
 
 6/08/25
-<img width="627" height="547" alt="image" src="https://github.com/user-attachments/assets/ba20f79a-9be4-419a-b784-02bc24ccc47f" />
+<img width="450" height="400" alt="image" src="https://github.com/user-attachments/assets/ba20f79a-9be4-419a-b784-02bc24ccc47f" />
 
 
 

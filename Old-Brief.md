@@ -10,6 +10,15 @@ The animation I'm making is about a 17 year old freerunner called Infinito. His 
 Character creator website
 <img width="150" height="250" alt="image" src="https://github.com/user-attachments/assets/efad89d2-b29d-4659-a64e-c23371267658" />
 
+# Old feedback for my character
+# Feedback 1
+**Mahir**
+Good job, that looks good Aydrian but how will you animate? What are the actions he will be doing in the animations, overall, it is very good. 
+# Feedback 2
+**Joe Koloa**
+Feedback – I really love how your characters have these various features and better qualities, may we get to see more of those copies?
+
+
 # Old Creating a set 
 **Stage 1** 24/07/25 Apocalyptic city 
 <img width="350" height="250" alt="image" src="https://github.com/user-attachments/assets/d539e409-efd1-4694-8d07-465e8e62fa70" />

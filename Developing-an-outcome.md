@@ -4,7 +4,7 @@
 # 13/08/25 
 <img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/3ed7e2d6-91fc-40f8-8528-84f9e931b2bd" />
 
-# 13/08/25 <img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/fbb7c2d0-c7df-4fae-81e5-9702c62e1266" />
+# 13/08/25 <img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/fbb7c2d0-c7df-4fae-81e5-9702c62e1266" />
 * Added colours (Blue, pink, yellow, purple)
 
 # 13/08/25 <img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/a20bff8a-2f6a-48bd-8b3f-f67411c275d9" />

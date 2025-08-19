@@ -6,6 +6,4 @@ Good job, that looks good Aydrian but how will you animate? What are the actions
 **Joe Koloa**
 Feedback – I really love how your characters have these various features and better qualities, may we get to see more of those copies?
 
-# New Feedback
 
-**Mahir** "Good job"

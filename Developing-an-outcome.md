@@ -6,11 +6,11 @@
 
 # 13/08/25 
 <img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/fbb7c2d0-c7df-4fae-81e5-9702c62e1266" /> 
-**Added colours (Blue, pink, yellow, purple)**
+Added colours (Blue, pink, yellow, purple)
 
 # 13/08/25
 <img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/a20bff8a-2f6a-48bd-8b3f-f67411c275d9" /> 
-**Added different material called Matcap, to give it shine**
+Added different material called Matcap, to give it shine
 
 
 

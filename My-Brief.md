@@ -1,5 +1,7 @@
 # Initial brief
-My initial brief is an interactive blob on Spline. You can move it around and can form into different shapes.
+My initial brief is two interactive objects on Spline.
+1. An interactive colorful blob
+2. An interactive blood cell
 
 
 

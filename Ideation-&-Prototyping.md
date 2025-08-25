@@ -1,2 +1,2 @@
 # Ideation & Prototyping
-My ideation is two interactive objects, the first project is a blob and the second project is a drop of blood. 
+My ideation are two objects, the first project is a animated blob and the second project is an interactive blob.

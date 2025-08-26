@@ -1,6 +1,1 @@
-My Software
-
-* Spline.com
-* Character Creator
-* Draw.io
-* Thumbnails
+I've used Spline to make my projects

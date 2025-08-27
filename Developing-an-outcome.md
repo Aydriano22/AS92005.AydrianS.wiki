@@ -16,6 +16,10 @@ Added different material called Matcap, to give it shine
 <img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/6ffbce76-9ea8-4e89-9eb0-e18d63065b12" />
 Second project
 
+# 28/08/25
+<img width="550" height="491" alt="image" src="https://github.com/user-attachments/assets/5f658d58-949c-496f-8268-d4c689b2362e" />
+
+
 
 
 

@@ -4,6 +4,7 @@ First project
 
 # 13/08/25 
 <img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/3ed7e2d6-91fc-40f8-8528-84f9e931b2bd" />
+Shaping the blob
 
 # 13/08/25 
 <img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/fbb7c2d0-c7df-4fae-81e5-9702c62e1266" /> 
